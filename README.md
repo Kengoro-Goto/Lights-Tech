@@ -15,5 +15,5 @@ Lights Tech is an independent AI and computational linguistics studio bridging h
 
 ## Contact & Profile
 
-• Research Profile: [The University of Manchester](https://research.manchester.ac.uk/en/persons/kengoro-goto/)
+• Research Profile: [The University of Manchester](https://research.manchester.ac.uk/en/persons/kengoro-goto/)  
 • Email: goto.kengoro@gmail.com
