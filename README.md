@@ -10,9 +10,9 @@ Lights Tech is an independent AI and computational linguistics studio bridging h
 
 ## Focus Areas
 
-**Corpora:** Multi-layered, AI-native Semitic corpora designed for variationist sociolinguistic analysis, GIS mapping, and statistics.  
-**Across (Analytical Engine):** Comprehensive, AI-native statistical analysis and spatial mapping across languages, regions, social ladders, genders, periods, communities, religious denominations, and registers.  
-**Language Learning:** Evidence-based study platforms for Biblical and ancient Semitic languages.
+- **Corpora:** Multi-layered, AI-native Semitic corpora designed for variationist sociolinguistic analysis, GIS mapping, and statistics.  
+- **Across (Analytical Engine):** Comprehensive, AI-native statistical analysis and spatial mapping across languages, regions, social ladders, genders, periods, communities, religious denominations, and registers.  
+- **Language Learning:** Evidence-based study platforms for Biblical and ancient Semitic languages.
 
 ## Contact & Profile
 
