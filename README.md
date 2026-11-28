@@ -1,8 +1,8 @@
 # Lights-Tech
 
-**Founded:** 11th March 2026
-**Founder:** Kengoro Goto, PhD (The University of Manchester)
-**Location:** Fukuoka, Japan
+**Founded:** 11th March 2026  
+**Founder:** Kengoro Goto, PhD (The University of Manchester)  
+**Location:** Fukuoka, Japan  
 
 ## Overview
 
