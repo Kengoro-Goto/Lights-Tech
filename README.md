@@ -10,7 +10,7 @@ Lights Tech is an independent AI and computational linguistics studio bridging h
 
 ## Focus Areas
 
-- Analytical Tools & Corpora: Quantitative analysis and mapping for ancient texts and AI-native linguistic datasets.
+- Analytical Tools & Corpora: Quantitative analysis and mapping tools for ancient texts and AI-native linguistic datasets.
 - Language Learning: Evidence-based study platforms for Biblical and ancient Semitic languages.
 
 ## Contact & Profile
