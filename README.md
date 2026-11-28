@@ -1,17 +1,19 @@
 # Lights-Tech
 
-**Founded:** 2026-03-11  
-**Representative:** Kengoro Goto
+**Founded:** 11th March 2026
+**Founder:** Kengoro Goto, PhD (The University of Manchester)
+**Location:** Fukuoka, Japan
 
-## Business Overview
-- App development  
-- Web content services  
-- IT support services  
+## Overview
 
-## Purpose
-This repository marks the official launch of Lights-Tech.  
-It serves as a record of our projects, development progress, and the foundation of our IT business.
+Lights-Tech is an independent AI and computational linguistics studio bridging historical-comparative philology with modern data science for Biblical and Ancient Northwest Semitic languages.
 
-## Notes
-- Initial commit to commemorate the founding of Lights-Tech.  
-- Future projects, apps, and web services will be developed and tracked here.
+## Focus Areas
+
+• Analytical Tools & Corpora: Quantitative mapping for ancient texts and AI-native linguistic datasets (Lights-Bible-Project).
+• Language Learning: Evidence-based study platforms for Biblical Hebrew and ancient Semitic languages.
+
+## Contact & Profile
+
+• Research Profile: The University of Manchester | ORCID
+• Email: goto.kengoro@gmail.com
