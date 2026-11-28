@@ -10,10 +10,11 @@ Lights Tech is an independent AI and computational linguistics studio bridging h
 
 ## Focus Areas
 
-• Analytical Tools & Corpora: Quantitative analysis and mapping for ancient texts and AI-native linguistic datasets.
-• Language Learning: Evidence-based study platforms for Biblical and ancient Semitic languages.
+- Analytical Tools & Corpora: Quantitative analysis and mapping for ancient texts and AI-native linguistic datasets.
+- Language Learning: Evidence-based study platforms for Biblical and ancient Semitic languages.
 
 ## Contact & Profile
 
-• Research Profile: [The University of Manchester](https://research.manchester.ac.uk/en/persons/kengoro-goto/)  
-• Email: goto.kengoro@gmail.com
+- Research Profile: [The University of Manchester](https://manchester.ac.uk)
+- Research Output: [Academia](https://manchester.academia.edu/KengoroGoto)
+- Email: goto.kengoro@gmail.com
